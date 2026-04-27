@@ -1,6 +1,6 @@
 {
   "name": "claude-subagent-budget",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pre-flight cost & quota estimator for Claude Code subagent spawns. Estimate Anthropic Max plan / ChatGPT Plus quota consumption, duration, and risk before launching multi-agent workflows.",
   "bin": {
     "claude-subagent-budget": "./index.js"
