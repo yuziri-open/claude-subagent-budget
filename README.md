@@ -245,6 +245,37 @@ Plan JSON
 - Anthropic Max plan quota figures are approximations; calibrate from observed usage.
 - Per-agent runtime values are based on observed Claude Code behavior with default plans/skills. Override via `agentRuntimes` argument to `predictDuration()`.
 
+## Releasing
+
+Publishing is fully automated via GitHub Actions on tag push.
+
+### One-time setup (maintainer)
+
+1. Create an **npm Automation Token** at https://www.npmjs.com/settings/<your-username>/tokens (scope: `Automation`).
+2. Add it to the repo as a secret named `NPM_TOKEN` (Settings → Secrets and variables → Actions → New repository secret).
+
+### Each release
+
+```bash
+# Bump version in package.json
+npm version patch     # or minor / major
+
+# Push the commit + the tag created by npm version
+git push origin main
+git push origin v0.1.1
+```
+
+The `Publish to npm` workflow runs automatically on `v*` tag push:
+1. Runs smoke tests (`test/run.js`)
+2. Verifies tag matches `package.json` version
+3. Publishes to npm with provenance (`--provenance`)
+
+You can also dry-run the publish from the GitHub Actions UI (Run workflow → enable "dry_run").
+
+### CI
+
+The `Test` workflow runs the smoke tests on every push to `main` and every PR, across Node 18/20/22 on Ubuntu/macOS/Windows.
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
