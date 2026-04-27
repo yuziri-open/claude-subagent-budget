@@ -1,0 +1,17 @@
+{
+  "plan": [
+    {
+      "agent": "writer",
+      "task": "Generate one SEO article",
+      "model": "opus",
+      "expected_chars": 5500
+    },
+    {
+      "agent": "qa-guard",
+      "task": "QA review",
+      "model": "sonnet",
+      "expected_chars": 5500
+    }
+  ],
+  "parallelism": 1
+}

@@ -1,0 +1,86 @@
+{
+  "user_plan": "max_100",
+  "claude_max_plans": {
+    "pro": {
+      "tier_name": "Claude Pro ($20)",
+      "5h_token_quota": {
+        "opus": 1100000,
+        "sonnet": 5500000,
+        "haiku": 11000000
+      },
+      "_note": "Anthropicは具体数値を非公開。Pro=Opus~45 msg/5h を1msg=20Kとして概算"
+    },
+    "max_100": {
+      "tier_name": "Claude Max ($100)",
+      "5h_token_quota": {
+        "opus": 5500000,
+        "sonnet": 27500000,
+        "haiku": 55000000
+      },
+      "_note": "Pro の 5倍想定（Anthropic公式: Max $100 = 5x Pro）"
+    },
+    "max_200": {
+      "tier_name": "Claude Max ($200)",
+      "5h_token_quota": {
+        "opus": 22000000,
+        "sonnet": 110000000,
+        "haiku": 220000000
+      },
+      "_note": "Pro の 20倍想定（Anthropic公式: Max $200 = 20x Pro）"
+    }
+  },
+  "chatgpt_plans": {
+    "plus": {
+      "tier_name": "ChatGPT Plus ($20)",
+      "5h_token_quota": 500000,
+      "_note": "Codex CLI 経由の gpt-5.5 等。実測ベース要校正"
+    },
+    "pro": {
+      "tier_name": "ChatGPT Pro ($200)",
+      "5h_token_quota": 5000000,
+      "_note": "推定値。実測要校正"
+    }
+  },
+  "models": {
+    "opus": {
+      "input_per_1m": 15,
+      "output_per_1m": 75,
+      "currency": "USD",
+      "anthropic_quota_key": "opus",
+      "_note": "API課金時の参考レート。Maxプラン購読中はsubscription扱い"
+    },
+    "sonnet": {
+      "input_per_1m": 3,
+      "output_per_1m": 15,
+      "currency": "USD",
+      "anthropic_quota_key": "sonnet"
+    },
+    "haiku": {
+      "input_per_1m": 0.8,
+      "output_per_1m": 4,
+      "currency": "USD",
+      "anthropic_quota_key": "haiku"
+    },
+    "gpt-5.5": {
+      "plan": "chatgpt-plus",
+      "rate_limit": "5h_quota",
+      "approx_tokens_per_5h": 500000
+    },
+    "gpt-5.4": {
+      "plan": "chatgpt-plus",
+      "rate_limit": "5h_quota",
+      "approx_tokens_per_5h": 500000
+    },
+    "gpt-4o": {
+      "input_per_1m": 2.5,
+      "output_per_1m": 10,
+      "currency": "USD"
+    },
+    "gpt-4o-mini": {
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.6,
+      "currency": "USD"
+    }
+  },
+  "exchange_rate_usd_jpy": 150
+}

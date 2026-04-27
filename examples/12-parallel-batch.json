@@ -1,0 +1,23 @@
+{
+  "plan": [
+    {
+      "agent": "writer",
+      "task": "Generate one SEO article (5,500 chars, h2/h3 structure)",
+      "model": "opus",
+      "expected_chars": 5500
+    },
+    {
+      "agent": "codex-rescue",
+      "task": "Fact-check the article (--fresh, 7+ check observations)",
+      "model": "gpt-5.5",
+      "expected_chars": 5500
+    },
+    {
+      "agent": "qa-guard",
+      "task": "QA review against client style rules",
+      "model": "sonnet",
+      "expected_chars": 5500
+    }
+  ],
+  "parallelism": 12
+}

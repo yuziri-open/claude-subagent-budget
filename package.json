@@ -1,0 +1,45 @@
+{
+  "name": "claude-subagent-budget",
+  "version": "0.1.0",
+  "description": "Pre-flight cost & quota estimator for Claude Code subagent spawns. Estimate Anthropic Max plan / ChatGPT Plus quota consumption, duration, and risk before launching multi-agent workflows.",
+  "bin": {
+    "claude-subagent-budget": "./index.js"
+  },
+  "main": "./index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "max-plan",
+    "subagent",
+    "budget",
+    "cost-estimation",
+    "quota",
+    "pre-flight",
+    "multi-agent"
+  ],
+  "author": "yuziri-open",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuziri-open/claude-subagent-budget.git"
+  },
+  "homepage": "https://github.com/yuziri-open/claude-subagent-budget#readme",
+  "bugs": {
+    "url": "https://github.com/yuziri-open/claude-subagent-budget/issues"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "config/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ]
+}

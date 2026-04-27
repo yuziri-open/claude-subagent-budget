@@ -1,0 +1,17 @@
+{
+  "plan": [
+    {
+      "agent": "analyst-scout",
+      "task": "Full SERP analysis + competitor research",
+      "model": "opus",
+      "expected_chars": 8000
+    },
+    {
+      "agent": "archivist-vault",
+      "task": "Record analysis report",
+      "model": "haiku",
+      "expected_chars": 1000
+    }
+  ],
+  "parallelism": 1
+}
